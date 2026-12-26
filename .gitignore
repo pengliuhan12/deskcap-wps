@@ -1,0 +1,16 @@
+# dependencies (none at runtime, but ignore if added later)
+node_modules/
+
+# demo run data: audit log, backups, temporary copies, marker
+examples/demo/.deskcap-data/
+examples/demo/.deskcap-demo
+
+# local environment / secrets
+.env
+.env.*
+
+# packaging and scratch
+*.tgz
+_tmp/
+test/.tmp/
+coverage/

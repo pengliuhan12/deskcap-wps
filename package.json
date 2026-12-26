@@ -1,0 +1,61 @@
+{
+  "name": "deskcap-wps",
+  "version": "0.2.0",
+  "description": "DeskCap — a safety-first MCP gateway that lets any coding agent read, edit, lay out and visually review WPS Spreadsheets documents on a Windows desktop (dry-run first, backup before write, full audit).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/pengliuhan12/deskcap-wps#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pengliuhan12/deskcap-wps.git"
+  },
+  "bugs": {
+    "url": "https://github.com/pengliuhan12/deskcap-wps/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "deskcap": "bin/deskcap.mjs"
+  },
+  "files": [
+    "bin",
+    "src",
+    "ps",
+    "scripts/demo.mjs",
+    "scripts/probe-upstream.mjs",
+    "examples/demo/quarterly-review.xlsx",
+    "examples/demo/quarterly-review.pdf",
+    "examples/demo/regional-detail.pdf",
+    "examples/demo/preview-sales-dashboard-1.png",
+    "examples/demo/preview-regional-detail-1.png",
+    "examples/demo/preview-regional-detail-2.png",
+    "examples/demo/demo-result.json",
+    "docs",
+    "test",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "start": "node bin/deskcap.mjs",
+    "doctor": "node bin/deskcap.mjs doctor",
+    "test": "node --test test/unit/*.test.mjs",
+    "test:e2e": "node --test --test-concurrency=1 test/e2e/*.test.mjs",
+    "test:all": "node --test --test-concurrency=1 test/unit/*.test.mjs test/e2e/*.test.mjs",
+    "demo": "node bin/deskcap.mjs demo",
+    "probe:upstream": "node scripts/probe-upstream.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "wps",
+    "spreadsheets",
+    "excel",
+    "windows",
+    "desktop-automation",
+    "coding-agent",
+    "ai-agent",
+    "com"
+  ]
+}

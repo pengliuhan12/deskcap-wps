@@ -1,0 +1,85 @@
+{
+  "ok": true,
+  "outDir": "examples/demo",
+  "tools": 20,
+  "protocolVersion": "2025-06-18",
+  "wps": "Microsoft Excel 12.0",
+  "workbook": {
+    "path": "examples/demo/quarterly-review.xlsx",
+    "bytes": 18344,
+    "sha256": "214d5cc7d4e2a963ff261ffd3ddd414ebbe03dc240f90c1ff606c95a5af41e9e"
+  },
+  "pdfs": [
+    {
+      "name": "dashboard",
+      "path": "examples/demo/quarterly-review.pdf",
+      "bytes": 82645,
+      "sha256": "819029f399cdda6642939c41150631a48f4e00d8083521cac4f10076a743ad7c",
+      "page_count": 1
+    },
+    {
+      "name": "detail",
+      "path": "examples/demo/regional-detail.pdf",
+      "bytes": 41317,
+      "sha256": "52817dbfac7d42aa11b19c4a089ed7f182fd5efb4ec3da8089a3b9fd4c4d425b",
+      "page_count": 2
+    }
+  ],
+  "previews": [
+    {
+      "path": "examples/demo/preview-sales-dashboard-1.png",
+      "bytes": 229303,
+      "sha256": "2717def58fd1dbbe07d1c4a570b2b5754b578f94d35dc2db7fe6558e883631f9"
+    },
+    {
+      "path": "examples/demo/preview-regional-detail-1.png",
+      "bytes": 156733,
+      "sha256": "5871a5354ae4f3a011ffd41d32231db19e91e7568147a758f03c3e17fdb82f37"
+    },
+    {
+      "path": "examples/demo/preview-regional-detail-2.png",
+      "bytes": 164469,
+      "sha256": "6bc14f7d13915fd125a419923fdd1662e5fb6186f4e235cf1fb2eddd3b6ce8fa"
+    }
+  ],
+  "backups": 33,
+  "audit": {
+    "file": "examples/demo/.deskcap-data/audit.jsonl",
+    "entries": 61
+  },
+  "expectedTotalRevenue": 213135,
+  "apiCalls": 61,
+  "auditTools": [
+    "wps_status",
+    "wps_new_workbook",
+    "wps_write_range",
+    "wps_read_range",
+    "wps_format_range",
+    "wps_autofit",
+    "wps_freeze_panes",
+    "wps_chart",
+    "wps_list_charts",
+    "wps_edit_chart",
+    "wps_manage_sheets",
+    "wps_merge_cells",
+    "wps_sort_range",
+    "wps_save_workbook",
+    "wps_filter_range",
+    "wps_export_pdf",
+    "wps_review_pdf",
+    "wps_close_workbook",
+    "wps_open_workbook"
+  ],
+  "reopenedVerified": true,
+  "status": {
+    "platform": "win32",
+    "app": {
+      "name": "Microsoft Excel",
+      "version": "12.0",
+      "mode": "dedicated-hidden"
+    },
+    "active_workbook": "",
+    "workbook_count": 0,
+    "workbooks": []
+  }
+}
